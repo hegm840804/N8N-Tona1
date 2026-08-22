@@ -12,5 +12,11 @@ services:
         value: "5678"
       - key: N8N_PROTOCOL
         value: https
+      - key: NODE_OPTIONS
+        value: "--max-old-space-size=450"
+      - key: EXECUTIONS_DATA_PRUNE
+        value: "true"
+      - key: EXECUTIONS_DATA_MAX_AGE
+        value: "168"
       - key: N8N_ENCRYPTION_KEY
         generateValue: true

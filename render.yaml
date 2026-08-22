@@ -14,7 +14,7 @@ services:
         value: https
       - key: N8N_EDITOR_BASE_URL
         value: https://n8n-service-q8pq.onrender.com
-      - key: WEBHOOK_URL
+      - key: N8N_WEBHOOK_URL
         value: https://n8n-service-q8pq.onrender.com/
       - key: N8N_ENCRYPTION_KEY
         generateValue: true
